@@ -1,0 +1,17 @@
+{
+  "name": "serbest-bolge-haritasi",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "robot": "node robots/calistir.js",
+    "kur": "node kur.js",
+    "test": "node --test test/sistem.test.js"
+  },
+  "dependencies": {
+    "pdfjs-dist": "4.10.38"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
