@@ -1,0 +1,20 @@
+{
+ "istatistik": {
+  "zaman": "2026-12-30T11:37:36.954Z",
+  "tamam": true,
+  "mesaj": "ticaret hacmi 2020, 2021, 2022, 2023, 2024, 2025 alındı; istihdam 2023, 2024, 2025 alındı",
+  "sonBasari": "2026-12-30T11:37:36.954Z"
+ },
+ "haber": {
+  "zaman": "2026-12-30T11:37:58.591Z",
+  "tamam": false,
+  "mesaj": "Haber kaynağına ulaşılamadı.",
+  "sonBasari": null
+ },
+ "mevzuat": {
+  "zaman": "2026-12-30T11:38:03.147Z",
+  "tamam": true,
+  "mesaj": "30 gün, 274 belge tarandı; 0 yeni madde; 7 gün yeniden denenecek",
+  "sonBasari": "2026-12-30T11:38:03.147Z"
+ }
+}
